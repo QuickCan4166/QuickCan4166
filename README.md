@@ -1,5 +1,5 @@
 # 💫 About Me:
-Just a chill guy screwing with computers
+Just a guy screwing with computers
 
 
 ## 🌐 Socials:
